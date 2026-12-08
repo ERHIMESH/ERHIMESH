@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,45:DB2777,100:F59E0B&height=220&section=header&text=Himesh%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Frontend%20Developer%20%E2%80%A2%20Tech%20Educator%20%E2%80%A2%20B.Tech%20CSE&descSize=19&descAlignY=56&animation=fadeIn" alt="Himesh Kumar banner" />
 
 <a href="https://github.com/ERHIMESH">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=React+%7C+JavaScript+%7C+HTML+%7C+CSS+%7C+Python;Novathon+Champion+%E2%80%94+Ranked+%231+Overall+%F0%9F%8F%86;3x+Campus+Ambassador+%E2%80%94+Google+%7C+IIT+Delhi+%7C+IIT+Guwahati;Explaining+B.Tech+concepts+on+Crafto+Engineer+%F0%9F%93%BA;Open+to+Frontend+%26+AI+Internships+%F0%9F%9A%80" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=React+%7C+JavaScript+%7C+HTML+%7C+CSS+%7C+Python;Novathon+Champion+%E2%80%94+Ranked+%231+Overall+%F0%9F%8F%86;4x+Campus+Ambassador+%E2%80%94+Google+%7C+IIT'S;Explaining+B.Tech+concepts+on+Crafto+Engineer+%F0%9F%93%BA;Open+to+Frontend+%26+AI+Internships+%F0%9F%9A%80" alt="Animated introduction" />
 </a>
 
 <p><b>I turn ideas into responsive web experiences and difficult engineering topics into simple videos.</b></p>
